@@ -1,0 +1,9 @@
+.content-container {
+  width: 60vw;
+  margin: auto;
+  min-height: 600px
+}
+
+.title-todo {
+  text-align: center;
+}
